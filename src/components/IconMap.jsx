@@ -1,0 +1,56 @@
+import {
+  Braces,
+  Bug,
+  Cloud,
+  Code,
+  Code2,
+  Database,
+  FileCode,
+  FileCode2,
+  GitBranch,
+  Layers,
+  Layout,
+  Network,
+  Palette,
+  Plug,
+  Send,
+  Server,
+  Smartphone,
+  SmartphoneCharging,
+  Sparkles,
+  Table2,
+  Terminal,
+  Wrench,
+  Zap,
+} from 'lucide-react'
+
+const iconMap = {
+  Smartphone,
+  Server,
+  Database,
+  Plug,
+  Bug,
+  Sparkles,
+  Layout,
+  Code2,
+  FileCode2,
+  Palette,
+  Braces,
+  Terminal,
+  Zap,
+  Code,
+  Layers,
+  Network,
+  Table2,
+  Wrench,
+  FileCode,
+  SmartphoneCharging,
+  Send,
+  GitBranch,
+  Cloud,
+}
+
+export function DynamicIcon({ name, className = 'w-5 h-5' }) {
+  const IconComponent = iconMap[name] || Code2
+  return <IconComponent className={className} aria-hidden="true" />
+}
